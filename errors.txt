@@ -1,0 +1,4 @@
+Line 4: grams must be a whole number
+Line 5: grams must be from 1 to 1000
+Line 7: grams must be from 1 to 1000
+Line 8: expected 2 values

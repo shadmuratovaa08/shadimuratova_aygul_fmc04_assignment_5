@@ -1,0 +1,10 @@
+Accepted: 1, Rejected: 0, Today grams: 750
+Accepted: 2, Rejected: 0, Today grams: 1150
+Accepted: 2, Rejected: 1, Today grams: 1150
+Accepted: 2, Rejected: 2, Today grams: 1150
+Accepted: 2, Rejected: 3, Today grams: 1150
+Accepted: 2, Rejected: 4, Today grams: 1150
+Accepted: 3, Rejected: 4, Today grams: 1400
+Accepted: 4, Rejected: 4, Today grams: 1700
+Accepted: 5, Rejected: 4, Today grams: 1820
+Accepted: 6, Rejected: 4, Today grams: 1910
